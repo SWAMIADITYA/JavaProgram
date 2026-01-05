@@ -1,7 +1,7 @@
 public class First{
-  public static void(String[] args){
+  public static void main(String[] args){
 
-    System.out.println("I Am learning DEVOPS!");
+    System.out.println("Aditya Fixed Bugs");
     
   }
 }
